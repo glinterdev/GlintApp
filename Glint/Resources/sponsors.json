@@ -1,0 +1,64 @@
+{
+  "sponsors" : [
+    {
+      "id" : "sidebar-house",
+      "slot" : "sidebar",
+      "headline" : "Your product here",
+      "body" : "The sidebar card is visible the whole time Glint is open.",
+      "cta" : "Sponsor Glint",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "5C6BFF",
+      "isPlaceholder" : true
+    },
+    {
+      "id" : "sidebar-second",
+      "slot" : "sidebar",
+      "headline" : "Second sidebar card",
+      "body" : "Slots rotate every nine seconds when more than one is loaded.",
+      "cta" : "Get placement",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "7A5CFF",
+      "isPlaceholder" : true
+    },
+    {
+      "id" : "home-hero-house",
+      "slot" : "homeHero",
+      "headline" : "Made something people leave running all day?",
+      "body" : "The home banner sits directly under the live desktop preview.",
+      "cta" : "Book this slot",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "8A6BFF",
+      "isPlaceholder" : true
+    },
+    {
+      "id" : "library-house",
+      "slot" : "libraryInline",
+      "headline" : "A sponsored tile in the grid",
+      "body" : "Sits between the third and fourth wallpaper, in the part of the app people scroll most.",
+      "cta" : "Get placement",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "3FBF9F",
+      "isPlaceholder" : true
+    },
+    {
+      "id" : "settings-house",
+      "slot" : "settings",
+      "headline" : "Support free wallpapers",
+      "body" : "Sponsors keep Glint free to download, with no account and no tracking.",
+      "cta" : "How it works",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "FF8A5C",
+      "isPlaceholder" : true
+    },
+    {
+      "id" : "menu-house",
+      "slot" : "menuBar",
+      "headline" : "Sponsor Glint",
+      "body" : "",
+      "cta" : "Open",
+      "url" : "https://example.com/sponsor",
+      "tintHex" : "5C6BFF",
+      "isPlaceholder" : true
+    }
+  ]
+}

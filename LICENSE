@@ -1,0 +1,37 @@
+Copyright (c) 2026 glinterdev. All rights reserved.
+
+Glint, including its source code, design, graphics, sponsorship placements and
+documentation, is the proprietary work of glinterdev.
+
+Permitted use
+-------------
+You may download the official builds of Glint published on the GitHub Releases
+page of this repository, and run them on your own computers, for personal use.
+Glint may check for and install updates from those official releases.
+
+Restricted use
+--------------
+Except as that permission allows, no right is granted, and you may not:
+
+  - copy, modify, merge, adapt or translate the source code or any part of it;
+  - create derivative works, forks or rebranded versions of Glint;
+  - distribute, publish, sell, sublicense or host Glint or any build of it;
+  - remove or alter copyright, licence or attribution notices, or any
+    sponsorship or advertising placement, in any copy;
+  - use Glint's name, icon or branding to promote another product.
+
+Reading the source code in this repository is allowed so that it can be
+inspected. Reading it does not give any right to reuse it.
+
+Written permission
+------------------
+Anything not described above needs prior written permission from the copyright
+holder.
+
+No warranty
+-----------
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
