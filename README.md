@@ -1,6 +1,6 @@
 # Glint
 
-A free macOS app that turns your own GIFs, videos and YouTube links into a live desktop wallpaper — with one wallpaper per display, per-display frame rate and resolution, and a Liquid Glass UI. (Sponsorship placements were built in and are switched off for now; see *Where the ads and sponsorships go*.)
+A free macOS app that turns your own GIFs, videos and YouTube links into a live desktop wallpaper — with one wallpaper per display, per-display frame rate and resolution, and a Liquid Glass UI. (The sponsorship machinery is still in the code, but no ad or sponsor interface is shown anywhere.)
 
 No screen recording permission is needed. Glint never captures your screen: it plays your own files in a window that sits behind everything else.
 
@@ -97,21 +97,21 @@ When Glint runs `yt-dlp`, it hands it a `PATH` that includes Homebrew's bin dire
 
 Only download videos you have the rights to use. Glint is not affiliated with YouTube.
 
-## Where the ads and sponsorships go
+## Sponsorship placements
 
-**The placements are switched off at the moment.** No page draws a card, the menu bar has no sponsor line, and Settings only manages the file. Nothing was deleted: `SponsorSlotView`, `sponsors.json`, `SponsorService`, the `Slot` list and the `showSponsors` setting are all still here, so putting a `SponsorSlotView(slot:)` back into the page that used it brings the placements back.
+**There is no sponsorship or advertising interface in the app at all.** No page draws a card, the menu bar has no sponsor line, and Settings has no sponsorship section — the button that wrote and revealed `sponsors.json` is gone with it.
 
-Every placement is a `SponsorSlotView` driven by `sponsors.json`. Slots are:
+What is kept is the machinery, so a campaign can be added later without rebuilding it: `SponsorSlotView`, `sponsors.json`, `SponsorService`, the `Slot` list and the `showSponsors` setting. Putting a `SponsorSlotView(slot:)` back into the page that used it, and the section back into Settings, brings the placements back.
 
-| Slot | Where it appears when placements are on |
+The slots a card can be written for:
+
+| Slot | Where it appeared when placements were on |
 | --- | --- |
-| `sidebar` | The card under the sidebar navigation, always on screen |
+| `sidebar` | The card under the sidebar navigation |
 | `homeHero` | The wide banner under the live preview on *Now showing* |
 | `libraryInline` | A tile between wallpapers in the library grid |
 | `settings` | The card at the bottom of *Displays* and *Settings* |
 | `menuBar` | One line in the menu bar menu |
-
-To plug in real campaigns, either edit `Glint/Resources/sponsors.json` before building, or press **Create sponsors.json** in Settings — Glint writes an editable copy to `~/Library/Application Support/Glint/sponsors.json` and prefers it over the bundled file on the next launch.
 
 A card looks like this:
 
@@ -128,9 +128,7 @@ A card looks like this:
 }
 ```
 
-`isPlaceholder: true` draws the card in the muted "your ad here" style, with a dashed border. Set it to `false` for a real campaign: it then uses the sponsor's tint, solid border and a clickable call to action that opens `url`. Multiple cards in one slot rotate every nine seconds with a fade.
-
-The **Show sponsor cards** switch that used to sit in Settings has been taken out with the placements; the setting it wrote is still there, and `SponsorSlotView` still honours it, so it can come back with them.
+`isPlaceholder: true` drew the card in the muted "your ad here" style. Set it to `false` for a real campaign: it uses the sponsor's tint, a solid border and a clickable call to action that opens `url`. Multiple cards in one slot rotate every nine seconds with a fade.
 
 ## Files
 

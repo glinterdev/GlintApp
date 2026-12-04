@@ -3,18 +3,16 @@ import SwiftUI
 
 struct SettingsView: View {
     @EnvironmentObject private var model: AppModel
-    @EnvironmentObject private var sponsors: SponsorService
     @EnvironmentObject private var tools: ToolInstaller
     @EnvironmentObject private var updates: UpdateService
 
     var body: some View {
         PageScaffold(title: "Settings",
-                     subtitle: "Quality, battery behaviour, imports, and where sponsorships live.") {
+                     subtitle: "Quality, battery behaviour, imports and updates.") {
             playbackQuality
             efficiency
             importing
             youtubeSupport
-            sponsorships
             storage
             updatesSection
             about
@@ -183,39 +181,6 @@ struct SettingsView: View {
             .toggleStyle(.switch)
             .controlSize(.small)
             .tint(Theme.accent)
-        }
-    }
-
-    // MARK: - Sponsors
-
-    private var sponsorships: some View {
-        SectionCard("Sponsorship placements",
-                    caption: "Switched off: no card appears anywhere in Glint for now. The cards and sponsors.json are kept, so placements can come back without losing them.") {
-            HStack(spacing: 9) {
-                Button {
-                    if let url = sponsors.writeEditableCopy() {
-                        NSWorkspace.shared.activateFileViewerSelecting([url])
-                        model.showToast(.success, "sponsors.json created",
-                                         "Edit it, then reopen Glint to load your campaigns.")
-                    } else {
-                        model.showToast(.error, "Could not write sponsors.json")
-                    }
-                } label: {
-                    Label("Create sponsors.json", systemImage: "doc.badge.plus")
-                }
-                .glassButton()
-
-                Text("\(sponsors.sponsors.count) cards loaded")
-                    .font(.system(size: 10.5))
-                    .foregroundStyle(Theme.textFaint)
-
-                Spacer(minLength: 0)
-            }
-
-            Text("Slots kept: " + Sponsor.Slot.allCases.map { $0.title }.joined(separator: " · "))
-                .font(.system(size: 10))
-                .foregroundStyle(Theme.textFaint)
-                .fixedSize(horizontal: false, vertical: true)
         }
     }
 
